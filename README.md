@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MKhurramPro&label=Profile%20Views&style=flat-square&color=06B6D4&labelColor=0F172A" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=princekhurramdev&label=Profile%20Views&style=flat-square&color=06B6D4&labelColor=0F172A" alt="Profile views"/>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Projects-22C55E?style=flat-square&labelColor=0F172A" alt="Status"/>
 <img src="https://img.shields.io/badge/Focus-Agentic%20AI-06B6D4?style=flat-square&labelColor=0F172A" alt="Focus"/>
 
@@ -267,7 +267,7 @@ Automates enrollment records, confirmations, Slack alerts, follow-ups, certifica
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MKhurramPro&theme=tokyonight&hide_border=true&background=0F172A&ring=06B6D4&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=princekhurramdev&theme=tokyonight&hide_border=true&background=0F172A&ring=06B6D4&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub streak"/>
 
 </div>
 
