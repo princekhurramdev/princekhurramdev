@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MKhurramPro&style=flat-square&color=blue" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=princekhurramdev&style=flat-square&color=blue" alt="Profile Views"/>
 </p>
 
 ---
